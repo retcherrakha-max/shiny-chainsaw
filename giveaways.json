@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1785083573000",
+    "channelId": "1516913499358363730",
+    "messageId": "1530961114781712507",
+    "prize": "t",
+    "days": 1,
+    "winnersCount": 2,
+    "endTimestamp": 1785169972,
+    "hostedBy": "1410876794713800754",
+    "participants": [
+      "1410876794713800754"
+    ],
+    "ended": true
+  },
+  {
+    "id": "1785083700799",
+    "channelId": "1516913499358363730",
+    "messageId": "1530961651203838116",
+    "prize": "w",
+    "days": 2,
+    "winnersCount": 2,
+    "endTimestamp": 1785256500,
+    "hostedBy": "1160639362439073812",
+    "participants": [
+      "1410876794713800754"
+    ],
+    "ended": true
+  },
+  {
+    "id": "1785083784783",
+    "channelId": "1516913499358363730",
+    "messageId": "1530962003609256130",
+    "prize": "2",
+    "days": 2,
+    "winnersCount": 2,
+    "endTimestamp": 1785256584,
+    "hostedBy": "1410876794713800754",
+    "participants": [
+      "1410876794713800754"
+    ],
+    "ended": true
+  }
+]

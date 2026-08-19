@@ -1,0 +1,18 @@
+{
+  "name": "rakha-system-bots",
+  "version": "2.0.0",
+  "description": "RAKHA SYSTEM 5-BOT SUITE",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.22.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
